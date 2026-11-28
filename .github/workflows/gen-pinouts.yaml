@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Generate Pinouts
       uses: chuckwagoncomputing/interactive-pinout@2.15
@@ -38,8 +38,8 @@ jobs:
         info-column: "type"
         colors: |
           {
-          "12v":"yellow";
-          "12V":"yellow";
+          "12v":"yellow",
+          "12V":"yellow",
           "5v":"red",
           "5V":"red",
           "at":"green",
